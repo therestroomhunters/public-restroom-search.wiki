@@ -5,8 +5,10 @@ MVP FEATURES
 2. Allow user to search by address
 3. Display map with nearby results
 4. When a result is clicked, information pops up including
-    a. distance away
-    b. etc
+* distance away
+* address
+* name
+* options (accessibility, gender neutral, changing table)
 5. provide user with directions/navigation to the restroom
 
 EXTRA FEATURES
